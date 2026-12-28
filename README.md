@@ -96,7 +96,7 @@ On 28 December 2026, with 5 invented vendor names and public test websites: 2 Hi
 - A demo with invented vendor names. No real company has used it yet.
 - **Low does not mean safe.** In the live run, a Low vendor still had 4 of 5 website safety settings missing. This is a first look, not a security audit.
 - The public leak list has only leaks that are already known and added to it.
-- The AI explanation sometimes only repeats the warning signs.
+- The live run used version 1, where the AI explanation often repeated the warning signs. Version 1.1 explains what the signs could lead to. It has been tested with stand-in services only.
 
 ## Credits
 
